@@ -1,5 +1,5 @@
 {
-  "name": "json-mcp-filter",
+  "name": "@iflow-mcp/json-mcp-filter",
   "version": "1.1.0",
   "repository": {
     "type": "git",
